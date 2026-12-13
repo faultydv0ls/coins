@@ -1,4 +1,4 @@
-_G.PrivateCode = "" -- Private server link code; works only on PC
+_G.PrivateCode = "37192003228098692999627253510187" -- Private server link code; works only on PC
 _G.ClaimRewards = true -- Claims lobby rewards after matches
 _G.AutoPickups = true -- Collects event pickups/tokens in match
 _G.AutoSkip = false -- Automatically votes to skip waves
@@ -7,12 +7,12 @@ _G.AutoMercenary = true -- Automatically uses Mercenary Base ability
 _G.AntiLag = false -- Reduces effects/animations to lower lag
 _G.AutoRestart = true -- Enables post-match handling; false leaves the result screen untouched
 _G.RejoinLoss = true -- On loss: true returns to lobby, false restarts and replays the saved strategy
-_G.AutoGatling = false -- Automatically uses Gatling Gun ability if equipped
-_G.TimeScale = false -- Enables the time scale settings below
-_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+_G.AutoGatling = true -- Automatically uses Gatling Gun ability if equipped
+_G.TimeScale = true -- Enables the time scale settings below
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = false, rainbow_bullet_lines = true, show_bullet_lines = true}
 -- [[ WEBHOOK SETTINGS ]]
-_G.SendWebhook = false -- Sends match result notifications to webhook
-_G.Webhook = "YOUR-WEBHOOK-URL-HERE" -- Discord webhook URL
+_G.SendWebhook = true -- Sends match result notifications to webhook
+_G.Webhook = "https://discord.com/api/webhooks/1581749685343883344/PDfDgrA2wyWSlHglhbhErdsivtJrG8d6g2RWjC9cCq56NUpHdgI-FddUYj1NqYv9onI0" -- Discord webhook URL
 
 shared.SpaceHubDirectMacroStarting = true
 local TDS = shared.TDSTable
