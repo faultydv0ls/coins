@@ -1,4 +1,4 @@
-_G.PrivateCode = "40866447421767667061734132110715" -- Private server link code; works only on PC
+_G.PrivateCode = "" -- Private server link code; works only on PC
 _G.ClaimRewards = true -- Claims lobby rewards after matches
 _G.AutoPickups = true -- Collects event pickups/tokens in match
 _G.AutoSkip = false -- Automatically votes to skip waves
