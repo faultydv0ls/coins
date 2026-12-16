@@ -12,7 +12,7 @@ _G.TimeScale = true -- Enables the time scale settings below
 _G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = false, rainbow_bullet_lines = true, show_bullet_lines = true}
 -- [[ WEBHOOK SETTINGS ]]
 _G.SendWebhook = true -- Sends match result notifications to webhook
-_G.Webhook = "https://discord.com/api/webhooks/1581749685343883344/PDfDgrA2wyWSlHglhbhErdsivtJrG8d6g2RWjC9cCq56NUpHdgI-FddUYj1NqYv9onI0" -- Discord webhook URL
+_G.Webhook = " -- Discord webhook URL
 
 shared.SpaceHubDirectMacroStarting = true
 local TDS = shared.TDSTable
@@ -22,7 +22,7 @@ end
 
 TDS:Loadout("Trapper", "Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Hacker")
 TDS:Mode("Fallen")
-TDS:GameInfo("Lay By", {"HiddenEnemies","Quarantine","ExplodingEnemies","Limitation","Committed","Fog","Glass"})
+TDS:GameInfo("Lay By", {"HiddenEnemies","Quarantine","SpeedyEnemies","ExplodingEnemies","Limitation","Committed","Fog","Glass"})
 
 if _G.TimeScale then
     TDS:UnlockTimeScale()
